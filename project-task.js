@@ -33,25 +33,59 @@ This activity reinforces:
 // ============================================
 
 // Script 1 - Greeting multiple users
-console.log("Welcome, Alice!");
-console.log("Welcome, Bob!");
-console.log("Welcome, Charlie!");
+function greetings(name) {
+   console.log(`Welcome, ${name}!`)
+}
+
+// console.log("Welcome, Alice!");
+// console.log("Welcome, Bob!");
+// console.log("Welcome, Charlie!");
+greetings("Alice");
+greetings("Bob")
+greetings("Charlie")
+
 
 // Script 2 - Sum calculation
-let num1 = 5, num2 = 10;
-let sum = num1 + num2;
-console.log("The sum of 5 and 10 is " + sum);
+// let num1 = 5, num2 = 10;
+// let sum = num1 + num2;
+// console.log("The sum of 5 and 10 is " + sum);
+
+function numSum(num1, num2) {
+   let total = num1 + num2;
+   console.log(`The sum of ${num1} and ${num2} is ${total}`)
+   return total
+}
+
+numSum(5, 10);
+
 
 // Script 3 - Product calculation
-let product = num1 * num2;
-console.log("The product of 5 and 10 is " + product);
+// let product = num1 * num2;
+// console.log("The product of 5 and 10 is " + product);
+
+function numMultiply( num1, num2) {
+   let product = num1 * num2;
+   console.log(`The product of ${num1} and ${num2} is ${product}`)
+}
+
+numMultiply(5, 10);
 
 // Script 4 - Print names from a list
-let names = ["Alice", "Bob", "Charlie"];
-console.log("Names in the list:");
-for (let i = 0; i < names.length; i++) {
-    console.log(names[i]);
+// let names = ["Alice", "Bob", "Charlie"];
+// console.log("Names in the list:");
+// for (let i = 0; i < names.length; i++) {
+//     console.log(names[i]);
+// }
+
+function printName(namesArr) {
+   let printOutput = "Names in the list:";
+   for(let i = 0; i < namesArr.length; i++) { // print each name
+      printOutput += i === 0 ? ` ${namesArr[i]}` : `, ${namesArr[i]}` // ternary for adding comma between names
+   }
+   console.log(printOutput);
 }
+
+printName(["Alice", "Bob", "Charlie"]);
 
 /*
 ===========================================
