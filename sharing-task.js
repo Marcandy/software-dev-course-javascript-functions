@@ -36,6 +36,21 @@ reusable functions that solve specific tasks. This activity encourages:
 // 3. Capitalize the role if needed.
 // 4. Return the result.
 
+/*
+function parameter : name , role
+return a string 
+*/
+
+function generateBadge(name, role) {
+    const formattedName = name[0].toUpperCase() + name.slice(1).toLowerCase();
+    const formattedRole = role[0].toUpperCase() + role.slice(1).toLowerCase();
+
+    return `Name: ${formattedName}, Role: ${formattedRole}`
+
+}
+
+console.log(generateBadge('Jhon', 'student'));
+console.log(generateBadge('jhonDavid', 'student'));
 
 // ============================================
 // 🧩 Task 2: Calculate Event Cost
@@ -51,6 +66,20 @@ reusable functions that solve specific tasks. This activity encourages:
 // 3. If so, apply a 10% discount.
 // 4. Return the final total.
 
+function calculateEventCost(attendees, costPerAttendee) {
+   let total = attendees * costPerAttendee;
+   if (attendees > 100) {
+      total *= 0.9;   // apply 10% discount
+   }
+   return total;
+}
+
+// Tests
+console.log(calculateEventCost(50, 20));    // 1000  (no discount)
+console.log(calculateEventCost(100, 20));   // 2000  (no discount — exactly 100, not over)
+console.log(calculateEventCost(150, 20));   // 2700  (3000 - 10%)
+console.log(calculateEventCost(200, 25));   // 4500  (5000 - 10%)
+
 
 // ============================================
 // 🧩 Task 3: Validate Email
@@ -64,6 +93,14 @@ reusable functions that solve specific tasks. This activity encourages:
 // 1. Check if the string includes both "@" and ".".
 // 2. Return true or false accordingly.
 
+
+function validateEmail(email) {
+    return email.includes('@') && email.includes('.');
+}
+
+console.log(validateEmail('mfsdd@gmail.com'));
+console.log(validateEmail('mfsddgmail.com'));
+console.log(validateEmail('tom@gmailcom'));
 
 // ============================================
 // 🧠 Collaborative Steps
